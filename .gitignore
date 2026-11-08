@@ -10,7 +10,7 @@ web_modules/
 .pnpm-store/
 
 # ==========================================
-# Environment variables (IMPORTANT)
+# Environment variables
 # ==========================================
 .env
 .env.*
@@ -45,6 +45,11 @@ out/
 .parcel-cache/
 .turbo/
 .astro/
+
+# ==========================================
+# Server uploads
+# ==========================================
+/server/uploads/
 
 # ==========================================
 # Testing and coverage
@@ -119,7 +124,6 @@ Desktop.ini
 .eslintcache
 .stylelintcache
 .grunt/
-.nyc_output/
 
 # ==========================================
 # Database local files
