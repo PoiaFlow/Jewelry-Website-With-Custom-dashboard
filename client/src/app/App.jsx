@@ -11,6 +11,7 @@ const ProductFormPage = lazy(() => import('../features/admin/ProductFormPage.jsx
 const StoreProductPage = lazy(() => import('../features/catalog/pages/StoreProductPage.jsx'));
 const HomePage = lazy(() => import('../features/catalog/pages/HomePage.jsx'));
 const ShopPage = lazy(() => import('../features/catalog/pages/ShopPage.jsx'));
+const GoldRatePage = lazy(() => import('../features/catalog/pages/GoldRatePage.jsx'));
 const InventoryPage = lazy(() => import('../features/admin/InventoryPage.jsx'));
 const AdminOrdersPage = lazy(() => import('../features/admin/OrdersPage.jsx'));
 const OrderDetailPage = lazy(() => import('../features/admin/OrderDetailPage.jsx'));
@@ -64,7 +65,7 @@ export default function App() {
         <Route path="account/orders" element={<CustomerOrdersPage />} />
         <Route path="product/:slug" element={<LegacyProductRedirect />} />
         <Route path="custom-order" element={<CustomOrderPage />} />
-        <Route path="gold-rate" element={<StoreInfoPage title="Today’s gold rate" description="Gold prices change throughout the day. Contact our team for the latest rate before placing an order or visiting the showroom." />} />
+        <Route path="gold-rate" element={<GoldRatePage />} />
         <Route path="contact" element={<StoreInfoPage title="Talk with our team" description="For product questions, delivery coverage and timelines, accepted payment methods, or return and exchange terms, send a request and the store will confirm details before you decide." />} />
         <Route path="about" element={<StoreInfoPage title="Made with care in Quetta" description="Explore the collection, review product and pricing details, or share an idea for a custom design." />} />
         <Route path="gold" element={<Navigate to="/shop" replace />} />

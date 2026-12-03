@@ -9,6 +9,14 @@ export const getMetalRates = asyncHandler(async (_request, response) => {
   response.json({ items: await listMetalRates() });
 });
 
+export const getPublicMetalRates = asyncHandler(async (_request, response) => {
+  const rates = await listMetalRates();
+  response.setHeader('Cache-Control', 'no-store');
+  response.json({
+    items: rates.map(({ metal, purity, rate, updatedAt }) => ({ metal, purity, rate, updatedAt })),
+  });
+});
+
 export const getMetalRateHistory = asyncHandler(async (request, response) => {
   const limit = Math.max(1, Math.min(100, Number.parseInt(request.query.limit, 10) || 30));
   response.setHeader('Cache-Control', 'no-store');

@@ -120,6 +120,13 @@ export const adminMetalRates = {
   publish: (payload) => metalRateRequest('/', { method: 'POST', body: JSON.stringify(payload) }),
 };
 
+export async function getPublicMetalRates() {
+  const response = await fetch('/api/metal-rates', { headers: { Accept: 'application/json' } });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(result.error || 'Metal rates could not be loaded.');
+  return result;
+}
+
 async function customRequestAdminRequest(path = '', options = {}) {
   const response = await fetch(`/api/admin/custom-requests${path}`, {
     ...options,
