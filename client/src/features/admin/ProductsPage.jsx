@@ -115,8 +115,8 @@ export default function ProductsPage() {
           <h1 className="mt-1 text-3xl font-semibold tracking-tight text-neutral-950 dark:text-white sm:text-4xl">Products</h1>
           <p className="mt-1.5 text-sm text-neutral-500 dark:text-neutral-400">Manage jewelry, variants, stock, pricing and search previews.</p>
         </div>
-        <Link to="/admin/products/new" className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-neutral-950 px-5 text-sm font-medium text-white shadow-sm transition hover:bg-neutral-800 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200">
-          <Plus className="h-4 w-4" /> Add product
+        <Link to="/admin/products/new" className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-neutral-950 px-5 text-sm font-medium   shadow-sm transition hover:bg-neutral-800 dark:bg-white  dark:hover:bg-neutral-200">
+          <Plus className="h-4 className='text-white dark:text-black' w-4" /> <span className='text-white dark:text-black'>Add product</span>
         </Link>
       </div>
 
